@@ -40,3 +40,5 @@ npm run dev
 `src/services/user.service.js` logs `DATABASE HIT: Creating user...` every time it is called.
 - Send an **invalid** request: the log must **not** appear.
 - Send a **valid** request: the log **must** appear, and the data logged should be trimmed and lowercased!
+
+// Done by Harshit Mohanta
